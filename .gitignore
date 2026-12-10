@@ -1,0 +1,6 @@
+.env
+.env.*
+*.key
+*chat*.txt
+*personal*memory*.json
+.DS_Store
